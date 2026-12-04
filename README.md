@@ -1,0 +1,1 @@
+# okul-sohbet-uygulamas-resu
