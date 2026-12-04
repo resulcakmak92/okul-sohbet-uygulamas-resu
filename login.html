@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Giriş Yap - Okul Sohbet</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; flex-direction: column; justify-content: center; align-items: center; height: 100vh; background: #f4f6f7; margin: 0; }
+        .card { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 320px; text-align: center; }
+        .ataturk-img { width: 95px; border-radius: 50%; border: 2px solid #c0392b; margin-bottom: 10px; }
+        input { width: 100%; padding: 10px; margin: 8px 0; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        button { width: 100%; padding: 10px; background: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #2980b9; }
+        .dev-note { margin-top: 15px; font-size: 12px; color: #7f8c8d; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ataturk1930s.jpg/220px-Ataturk1930s.jpg" alt="Mustafa Kemal Atatürk" class="ataturk-img">
+        <h2 style="margin-top: 5px;">Okul Sohbet Giriş</h2>
+        <form method="POST">
+            <input type="text" name="username" placeholder="Kullanıcı Adı" required>
+            <input type="password" name="password" placeholder="Şifre" required>
+            <button type="submit">Giriş Yap</button>
+        </form>
+        <p style="font-size: 14px;">Hesabın yok mu? <a href="/register">Kayıt Ol</a></p>
+        <div class="dev-note">Geliştirici: <strong>Resul Çakmak</strong></div>
+    </div>
+</body>
+</html>
